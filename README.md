@@ -2,6 +2,10 @@
 
 # Android 已提交工程修改指南
 
+**合订本：[下载全部 5 个工程的完整修改教程（91 页）](guides/00_Android_Exam_Complete_Guide.pdf)**
+
+合订本顺序：Ass3 MVP → Ass3 MVVM → Ass3 MVI → Ass4 联网版 → Ass5 存储版。起始页分别为 1、16、31、46、66；保留分册书签和各册目录跳转。
+
 5 份独立的中文图文 PDF，以原提交 ZIP 为依据。每份从 **Part 1 改名** 开始，再讲 **Part 2 沿原架构换题**。点击 PDF 首页目录可跳转；黄底为原代码，绿色为改动示例，红箭头指操作位置。
 
 | 对应工程 | 指南 | 页数 | 重点 |
@@ -28,7 +32,7 @@
 - Ass4：`60322385_ZhangZirui_Assignment04.zip` 内 `BMI-MVVM/`。
 - Ass5：`Assignment05_ZhangZirui_60322385.zip` 内 `BMI-Storage/`。
 
-本仓库只放 5 份 PDF 和本索引，不包含原源码包、APK、构建缓存或 API Key。
+本仓库放 5 份独立 PDF、1 份合订本和本索引，不包含原源码包、APK、构建缓存或 API Key。
 
 ## 检查记录
 
